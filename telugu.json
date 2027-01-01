@@ -1,0 +1,36 @@
+{
+  "name": "Telugu",
+  "version": "3.11.0",
+  "scrapers": [
+    {
+      "id": "net77",
+      "name": "NetMirror (Net77)",
+      "description": "Multi-OTT streaming provider aggregating adaptive master HLS streams from Netflix, Amazon Prime Video, and Disney+ Hotstar via net90.cc with Vault-first TMDB metadata, multi-resolution playlist inspection, rich audio/HDR tags, and OpenSubtitles v3 + VDRK v2 + native subtitles",
+      "version": "1.7.0",
+      "author": "Euthopiar Core Team",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "providers/net77.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://net90.cc/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "es",
+        "fr",
+        "de",
+        "ja",
+        "multi"
+      ]
+    }
+  ]
+}
