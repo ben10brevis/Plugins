@@ -97,7 +97,7 @@
   "supportedTypes": [
     "tv"
   ],
-  "filename": "providers/nxsha.py",
+  "filename": "providers/nxsha.js",
   "enabled": true,
   "formats": [
     "m3u8",
