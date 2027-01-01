@@ -87,6 +87,26 @@
       "formats": ["m3u8"],
       "logo": "https://i.postimg.cc/hhWqkVQs/allmovieland.png",
       "contentLanguage": ["te"]
-    }
+    },
+    {
+  "id": "nxsha",
+  "name": "NxSha",
+  "description": "NxSha streaming provider with direct HLS and MP4 sources",
+  "version": "1.0.0",
+  "author": "NavPlay",
+  "supportedTypes": [
+    "tv"
+  ],
+  "filename": "providers/nxsha.py",
+  "enabled": true,
+  "formats": [
+    "m3u8",
+    "mp4"
+  ],
+  "logo": "https://nxsha.space/favicon.ico",
+  "contentLanguage": [
+    "en"
+  ]
+}
   ]
 }
